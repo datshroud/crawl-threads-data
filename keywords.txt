@@ -1,0 +1,97 @@
+# =========================================================
+#  NGUON CRAWL - moi dong 1 nguon, tien to quyet dinh kieu
+#    profile:<username>   -> trang ca nhan  (13 cau/post - TOT NHAT)
+#    kw:<tu khoa>         -> trang search   (1-3 cau/post)
+#    tag:<hashtag>        -> trang hashtag  (0.1-1 cau/post - kem)
+#  Dong bat dau bang # bi bo qua.
+#
+#  So do thuc te tu smoke test 140 post (xem bang "HIEU SUAT THEO NGUON"
+#  khi chay 3_clean.py) - dung no de them/bot nguon.
+# =========================================================
+
+# ================== PROFILE (uu tien cao nhat) ==================
+# Tim boi 0b_find_accounts.py roi loc bang mat (bo account ca nhan/hoc tap).
+# -- Chac chan la account dang ban tin --
+profile:homnaysonkdaxemthoisuchua
+profile:tin.24h
+profile:kenh14official
+profile:thuhang.taxhan
+profile:vutuantrader
+profile:vinhtrieuinvest
+profile:whynhow_genz
+# -- Kha nghi, de bo loc chu de trong 3_clean.py tu quyet --
+profile:gemcrypto.insight
+profile:skisb.bt
+profile:hongtran_9577
+profile:bdsdanglinhphat888
+
+# ================== TU KHOA: chinh sach / kinh te ==================
+kw:Quốc hội thông qua
+kw:Chính phủ ban hành
+kw:Nghị định mới
+kw:Bộ Giáo dục
+kw:Bộ Y tế
+kw:Ngân hàng Nhà nước
+kw:tỷ giá USD
+kw:thuế thu nhập cá nhân
+kw:giảm thuế VAT
+kw:lương tối thiểu
+kw:lương công chức
+kw:bảo hiểm xã hội
+kw:bảng giá đất
+kw:điều chỉnh giá điện
+kw:xuất khẩu Việt Nam
+kw:kinh tế Việt Nam
+
+# ================== TU KHOA: xa hoi / ha tang ==================
+kw:sáp nhập tỉnh
+kw:sáp nhập xã
+kw:đường sắt cao tốc Bắc Nam
+kw:sân bay Long Thành
+kw:tuyến metro
+kw:cao tốc Bắc Nam
+kw:ùn tắc giao thông
+kw:xử phạt nồng độ cồn
+kw:tai nạn giao thông
+kw:cấm thuốc lá điện tử
+
+# ================== TU KHOA: giao duc / y te ==================
+kw:tuyển sinh đại học
+kw:kỳ thi tốt nghiệp
+kw:bỏ xét tuyển học bạ
+kw:học phí đại học
+kw:sách giáo khoa
+kw:viện phí mới
+kw:bảo hiểm y tế
+kw:bệnh viện quá tải
+kw:dịch bệnh bùng phát
+
+# ================== TU KHOA: moi truong / an ninh / quoc te ==================
+kw:bão số
+kw:ngập lụt
+kw:sạt lở đất
+kw:ô nhiễm bụi mịn
+kw:lừa đảo online
+kw:an ninh mạng
+kw:công an khởi tố
+kw:tình hình thế giới
+kw:xung đột Gaza
+kw:quan hệ Việt Mỹ
+
+# ================== HASHTAG (giu lai 1 cai kha nhat) ==================
+tag:tintuc
+
+# =========================================================
+# DA TAT - so do thuc te qua kem, crawl chi ton thoi gian:
+#   tag:thoisu    0.27 cau/post  87% lech chu de
+#   tag:kinhte    0.19 cau/post  81% lech
+#   tag:vietnam   0.07 cau/post  93% lech  (15 post -> 1 cau)
+#   tag:giaoduc / tag:xahoi  (chua do, nhung cung ho hashtag)
+#
+# DA XOA - tu khoa chung chung, 61% post lech chu de:
+#   kw:thời sự    -> ra post "quan li thoi gian", "tim moi quan he"
+#   kw:tin nóng   -> ra post ban hang "TIN NONG DAY! K-BEAUTY..."
+#   kw:tin tức hôm nay / kw:tin mới nhất / kw:dư luận
+#   kw:giáo dục / kw:y tế / kw:giao thông  -> qua rong
+#   kw:giá vàng 0.25 / kw:bất động sản 0.30 / kw:lãi suất 0.44 cau/post
+# =========================================================

@@ -1,0 +1,50 @@
+# ============================================
+#  KHONG BAO GIO COMMIT - chua cookie dang nhap
+# ============================================
+auth/
+*.cookies
+storage_state*.json
+
+# ============================================
+#  Moi truong Python
+# ============================================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ============================================
+#  Trang thai crawl - RIENG TUNG MAY
+#  Neu commit, thanh vien khac keo ve se bi
+#  skip nham nguon hoac mat post
+# ============================================
+data/seen.txt
+data/done_sources.txt
+
+# ============================================
+#  File tam / IDE / OS
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.log
+Thumbs.db
+desktop.ini
+~$*.xlsx
+data/clean/_t*.txt
+
+# ============================================
+#  CO COMMIT (de nhom merge du lieu qua git):
+#    data/raw/posts_*.jsonl   - du lieu tho moi nguoi crawl
+#    data/clean/sentences.txt - cau da lam sach
+#    data/found_accounts.json - ket qua san account
+#    data/*.xlsx              - file nop
+#  Neu file qua nang thi bo comment 4 dong duoi:
+# ============================================
+# data/raw/
+# data/clean/
+# data/*.xlsx
+# data/found_accounts.json
